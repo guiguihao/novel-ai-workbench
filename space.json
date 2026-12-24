@@ -1,0 +1,8 @@
+{
+  "description": "一个通用长篇小说 AI 工作台：每本小说先写完整大纲与卷纲，定剧情线（主线、支线可多条、隐藏线），再逐章填细纲（带覆盖率与缺纲提醒、批量建章）并标注每章推进的剧情线，管理章节正文、人物、世界观、伏笔与素材，组装 AI 写作提示词，导出 TXT/Markdown。",
+  "entry": "client/dist/index.html",
+  "name": "长篇小说AI工作台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "chang-pian-xiao-shuo-aigong-zuo-tai"
+}
